@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Resume-Builder/static/css/main.8ddfbf75.css",
+    "main.js": "/Resume-Builder/static/js/main.2da82651.js",
+    "static/js/977.8d0e8add.chunk.js": "/Resume-Builder/static/js/977.8d0e8add.chunk.js",
+    "static/js/732.aa6624cb.chunk.js": "/Resume-Builder/static/js/732.aa6624cb.chunk.js",
+    "static/js/453.67f9d1cf.chunk.js": "/Resume-Builder/static/js/453.67f9d1cf.chunk.js",
+    "static/media/pdf.worker.min.js": "/Resume-Builder/static/media/pdf.worker.min.6eba02ca84d6c71adb03.js",
+    "index.html": "/Resume-Builder/index.html",
+    "main.8ddfbf75.css.map": "/Resume-Builder/static/css/main.8ddfbf75.css.map",
+    "main.2da82651.js.map": "/Resume-Builder/static/js/main.2da82651.js.map",
+    "977.8d0e8add.chunk.js.map": "/Resume-Builder/static/js/977.8d0e8add.chunk.js.map",
+    "732.aa6624cb.chunk.js.map": "/Resume-Builder/static/js/732.aa6624cb.chunk.js.map",
+    "453.67f9d1cf.chunk.js.map": "/Resume-Builder/static/js/453.67f9d1cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8ddfbf75.css",
+    "static/js/main.2da82651.js"
+  ]
+}
